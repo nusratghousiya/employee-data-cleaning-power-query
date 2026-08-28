@@ -46,6 +46,15 @@ I initially tried using Excel formulas to clean the data, but the process became
 
 Using Power Query made the process more efficient and structured and helped create a repeatable data-cleaning workflow.
 
+## Before Cleaning
+
+![Raw data](Raw%20data.png)
+
+
+## After Cleaning
+
+![Cleaned Data](Cleaned%20Data.png)
+
 ## Project Outcome
 
 The final dataset was cleaned, standardized, and prepared for further analysis.
